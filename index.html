@@ -5,8 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hakak Renew Insurans & Roadtax | Hakak Renew, Awak Tenang</title>
 
-<!-- Google Fonts: Poppins (Headers) & Inter (Body) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
@@ -345,8 +344,7 @@ header.scrolled .nav-links a {
       overflow: hidden;
     }
 
-/* Abstract structural geometric mesh for landing aesthetic */
-    .hero::before {
+.hero::before {
       content: '';
       position: absolute;
       top: 0;
@@ -358,8 +356,7 @@ header.scrolled .nav-links a {
       z-index: 1;
     }
 
-/* High-contrast mesh gradient glowing orb */
-    .hero-glow {
+.hero-glow {
       position: absolute;
       width: 400px;
       height: 400px;
@@ -411,8 +408,7 @@ header.scrolled .nav-links a {
       margin-bottom: 3rem;
     }
 
-/* Hero Responsive Image Styling */
-    .hero-visual {
+.hero-visual {
       display: flex;
       justify-content: center;
       position: relative;
@@ -438,8 +434,7 @@ header.scrolled .nav-links a {
       box-shadow: 0 30px 60px -15px rgba(226, 182, 89, 0.25);
     }
 
-/* Decorative element under image */
-    .img-glow-bg {
+.img-glow-bg {
       position: absolute;
       top: -10px;
       left: -10px;
@@ -453,7 +448,7 @@ header.scrolled .nav-links a {
     }
 
 /* ==========================================
-       5. SERVICES SECTION (Perkhidmatan)
+       5. SERVICES SECTION (Perkhidmatan - 4 Columns)
        ========================================== */
     .services {
       background-color: var(--bg-card-light);
@@ -461,17 +456,30 @@ header.scrolled .nav-links a {
 
 .services-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 2rem;
+      grid-template-columns: repeat(4, 1fr); /* Tetapkan susunan tepat 4 lajur */
+      gap: 1.5rem;
+    }
+
+/* Maklumbalas Responsif Lajur Servis */
+    @media (max-width: 1024px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+@media (max-width: 576px) {
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
 .service-card {
       background-color: var(--bg-light);
       border-radius: var(--radius-md);
-      padding: 2.5rem 2rem;
+      padding: 2.5rem 1.5rem;
       box-shadow: var(--shadow-sm);
       transition: var(--transition-normal);
-      border: 1px solid var(--gray-200);
+      border: 1px solid #E2E8F0;
       position: relative;
       overflow: hidden;
     }
@@ -532,8 +540,7 @@ header.scrolled .nav-links a {
       font-size: 0.95rem;
     }
 
-/* For customized card lists in service cards */
-    .service-list {
+.service-list {
       margin-top: 0.75rem;
       margin-bottom: 0.75rem;
       padding-left: 0.5rem;
@@ -560,7 +567,7 @@ header.scrolled .nav-links a {
     }
 
 /* ==========================================
-       6. WHY CHOOSE US (Kenapa Kena Pilih Hakak?)
+       6. WHY CHOOSE US
        ========================================== */
     .why-choose {
       background-color: var(--primary);
@@ -617,7 +624,7 @@ header.scrolled .nav-links a {
     }
 
 /* ==========================================
-       7. PRICING & SPECIAL OFFERS (Pakej)
+       7. PRICING & SPECIAL OFFERS
        ========================================== */
     .pricing-section {
       background-color: var(--bg-light);
@@ -632,7 +639,7 @@ header.scrolled .nav-links a {
 .price-card {
       background: white;
       border-radius: var(--radius-lg);
-      border: 1px solid var(--gray-200);
+      border: 1px solid #E2E8F0;
       padding: 3rem 2.5rem;
       position: relative;
       overflow: hidden;
@@ -656,8 +663,7 @@ header.scrolled .nav-links a {
       box-shadow: var(--shadow-lg);
     }
 
-/* Floating Horizontal Pill Badge - Preventing clipped corners */
-    .popular-tag {
+.popular-tag {
       position: absolute;
       top: 1.25rem;
       right: 1.25rem;
@@ -736,15 +742,15 @@ header.scrolled .nav-links a {
     }
 
 .feature-item svg.icon-check {
-      color: #10B981; /* Emerald Green */
+      color: #10B981;
     }
 
 .feature-item svg.icon-close {
-      color: #EF4444; /* Rose Red */
+      color: #EF4444;
     }
 
 /* ==========================================
-       8. TESTIMONIALS SECTION (Testimoni)
+       8. TESTIMONIALS SECTION
        ========================================== */
     .testimonials {
       background-color: var(--primary);
@@ -821,7 +827,7 @@ header.scrolled .nav-links a {
     }
 
 /* ==========================================
-       9. CONTACT SECTION & NEW DYNAMIC FORM (Polished UI)
+       9. CONTACT SECTION & NEW DYNAMIC FORM
        ========================================== */
     .contact-section {
       background-color: var(--bg-light);
@@ -842,8 +848,7 @@ header.scrolled .nav-links a {
       position: relative;
     }
 
-/* Subtle top glowing bar representing gold focus theme */
-    .contact-form-wrapper::before {
+.contact-form-wrapper::before {
       content: '';
       position: absolute;
       top: 0;
@@ -890,8 +895,7 @@ header.scrolled .nav-links a {
       color: #EF4444;
     }
 
-/* Polished Input Wrapper with Icon Integration */
-    .input-with-icon {
+.input-with-icon {
       position: relative;
       display: flex;
       align-items: center;
@@ -911,7 +915,7 @@ header.scrolled .nav-links a {
 .input-with-icon .form-input, 
     .input-with-icon .form-select {
       width: 100%;
-      padding: 0.95rem 1rem 0.95rem 3rem; /* Extra padding left for the integrated icon */
+      padding: 0.95rem 1rem 0.95rem 3rem;
       border: 2px solid #E2E8F0;
       border-radius: var(--radius-sm);
       background-color: #F8FAFC;
@@ -921,8 +925,7 @@ header.scrolled .nav-links a {
       transition: var(--transition-normal);
     }
 
-/* Hover & Active States */
-    .input-with-icon .form-input:hover,
+.input-with-icon .form-input:hover,
     .input-with-icon .form-select:hover {
       border-color: #CBD5E1;
     }
@@ -934,15 +937,13 @@ header.scrolled .nav-links a {
       box-shadow: 0 0 0 4px rgba(226, 182, 89, 0.15);
     }
 
-/* Change SVG Icon Color when Parent Input is focused */
-    .input-with-icon .form-input:focus ~ svg,
+.input-with-icon .form-input:focus ~ svg,
     .input-with-icon .form-select:focus ~ svg {
       color: var(--accent-gold);
       transform: scale(1.05);
     }
 
-/* Helper helper validation hint text below input fields */
-    .form-hint {
+.form-hint {
       font-size: 0.75rem;
       color: var(--text-muted);
       margin-top: 0.25rem;
@@ -956,6 +957,48 @@ header.scrolled .nav-links a {
       gap: 1.75rem;
     }
 
+/* CSS Tambahan khusus untuk Gaya Input Add-on Checkbox */
+    .checkbox-group {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 1rem;
+      margin-top: 0.25rem;
+    }
+
+.checkbox-label {
+      display: flex !important;
+      align-items: center !important;
+      gap: 0.6rem !important;
+      background: #F8FAFC;
+      border: 2px solid #E2E8F0;
+      padding: 0.75rem 1rem;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: var(--transition-fast);
+      font-size: 0.9rem !important;
+      font-weight: 600 !important;
+      text-transform: none !important;
+      letter-spacing: normal !important;
+      color: var(--text-dark) !important;
+    }
+
+.checkbox-label input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent-gold);
+      cursor: pointer;
+    }
+
+.checkbox-label:hover {
+      border-color: #CBD5E1;
+      background: #F1F5F9;
+    }
+
+.checkbox-label.checked {
+      border-color: var(--accent-gold);
+      background: rgba(226, 182, 89, 0.08);
+    }
+
 @media (max-width: 600px) {
       .contact-form-wrapper {
         padding: 3rem 1.5rem;
@@ -967,7 +1010,7 @@ header.scrolled .nav-links a {
     }
 
 /* ==========================================
-       10. FOOTER (3 Column Layout - Newsletter Removed)
+       10. FOOTER
        ========================================== */
     footer {
       background-color: var(--primary);
@@ -978,7 +1021,7 @@ header.scrolled .nav-links a {
 
 .footer-grid {
       display: grid;
-      grid-template-columns: 1.5fr 1fr 1fr; /* Balanced 3-column layout */
+      grid-template-columns: 1.5fr 1fr 1fr;
       gap: 3.5rem;
       margin-bottom: 3.5rem;
     }
@@ -1058,7 +1101,7 @@ header.scrolled .nav-links a {
       border-top: 1px solid rgba(255, 255, 255, 0.08);
       padding-top: 2rem;
       display: flex;
-      justify-content: center; /* Centered since legal links are removed */
+      justify-content: center;
       align-items: center;
       font-size: 0.85rem;
       text-align: center;
@@ -1068,8 +1111,7 @@ header.scrolled .nav-links a {
       color: var(--text-light-muted);
     }
 
-/* Tablet and Mobile Footer Adjustments */
-    @media (max-width: 991px) {
+@media (max-width: 991px) {
       .footer-grid {
         grid-template-columns: 1fr 1fr;
         gap: 3rem;
@@ -1094,7 +1136,7 @@ header.scrolled .nav-links a {
     }
 
 /* ==========================================
-       11. INTERACTIVE MODAL & POPUPS (FIXED!)
+       11. INTERACTIVE MODAL & POPUPS
        ========================================== */
     .modal-overlay {
       position: fixed;
@@ -1104,7 +1146,7 @@ header.scrolled .nav-links a {
       height: 100%;
       background: rgba(15, 23, 42, 0.85);
       backdrop-filter: blur(5px);
-      z-index: 2000; /* Ensure high z-index above everything */
+      z-index: 2000;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -1175,7 +1217,7 @@ header.scrolled .nav-links a {
     }
 
 /* ==========================================
-       12. RESPONSIVE BREAKPOINTS (Polish layout adjustments)
+       12. RESPONSIVE BREAKPOINTS
        ========================================== */
     @media (max-width: 1120px) {
       .hero-content h1 {
@@ -1255,10 +1297,7 @@ header.scrolled .nav-links a {
 </head>
 <body>
 
-<!-- ==========================================
-       1. NAVIGATION BAR
-       ========================================== -->
-  <header id="header">
+<header id="header">
     <div class="nav-container container">
       <a href="#home" class="logo">
         <img src="https://arleta.site/interactivelink/118/logo.jpg" alt="HAKAK RENEW" style="height: 45px; width: auto; border-radius: var(--radius-sm); object-fit: contain;">
@@ -1280,10 +1319,7 @@ header.scrolled .nav-links a {
     </div>
   </header>
 
-<!-- ==========================================
-       2. HERO SECTION
-       ========================================== -->
-  <section class="hero" id="home">
+<section class="hero" id="home">
     <div class="hero-glow"></div>
     <div class="container">
       <div class="hero-grid">
@@ -1303,7 +1339,6 @@ header.scrolled .nav-links a {
 <div class="hero-visual reveal">
           <div class="hero-img-wrapper">
             <div class="img-glow-bg"></div>
-            <!-- High-quality rasmi hero image pointing directly to correct URL with beautiful rounded borders -->
             <img src="https://arleta.site/interactivelink/118/hero-image-1.webp" class="hero-img" alt="Hakak Renew Insurans & Roadtax">
           </div>
         </div>
@@ -1311,10 +1346,7 @@ header.scrolled .nav-links a {
     </div>
   </section>
 
-<!-- ==========================================
-       3. SERVICES SECTION
-       ========================================== -->
-  <section class="services section-padding" id="services">
+<section class="services section-padding" id="services">
     <div class="container">
       <div class="section-header reveal">
         <h2>Perkhidmatan</h2>
@@ -1322,19 +1354,16 @@ header.scrolled .nav-links a {
       </div>
 
 <div class="services-grid">
-        <!-- Service 1: Insurans Kereta -->
         <div class="service-card reveal">
           <div class="service-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
           </div>
           <h3>Insurans kereta</h3>
-          <p>Menyediakan perlindungan untuk kenderaan anda daripada risiko seperti kemalangan, kerosakan, kecurian dan kebakaran (bergantung kepada jenis perlindungan yang dipilih seperti 1st party, 3rd party fire & theft atau 3rd party).</p>
+          <p>Menyediakan perlindungan untuk kenderaan anda daripada risiko kemalangan, kerosakan, kecurian dan kebakaran.</p>
         </div>
 
-<!-- Service 2: Insurans Motor -->
-        <div class="service-card reveal">
+<div class="service-card reveal">
           <div class="service-icon">
-            <!-- Custom Motorbike SVG -->
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <circle cx="5" cy="18" r="3"></circle>
               <circle cx="19" cy="18" r="3"></circle>
@@ -1343,34 +1372,29 @@ header.scrolled .nav-links a {
             </svg>
           </div>
           <h3>Insurans motor</h3>
-          <p>Memberikan perlindungan kepada motorsikal anda termasuk risiko kemalangan, kecurian, kebakaran serta perlindungan pihak ketiga mengikut polisi yang diambil.</p>
+          <p>Memberikan perlindungan kepada motosikal anda termasuk risiko kemalangan, kecurian, kebakaran serta pihak ketiga.</p>
         </div>
 
-<!-- Service 3: Renew Roadtax -->
-        <div class="service-card reveal">
+<div class="service-card reveal">
           <div class="service-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
           </div>
           <h3>Renew Roadtax</h3>
-          <p>Perkhidmatan pembaharuan roadtax kereta dan motor dengan mudah tanpa perlu berurusan di kaunter. Hakak bantu semak dokumen, proses pembaharuan dan pastikan kenderaan anda sah digunakan di jalan raya.</p>
+          <p>Proses pembaharuan roadtax dengan mudah tanpa bersesak. Hakak pastikan geran kenderaan anda sah di jalan raya.</p>
         </div>
 
-<!-- Service 4: Perlindungan insurans -->
-        <div class="service-card reveal">
+<div class="service-card reveal">
           <div class="service-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
           </div>
           <h3>Perlindungan insurans</h3>
-          <p>Hakak bantu pilih perlindungan yang sesuai mengikut jenis kenderaan, bajet dan keperluan anda.</p>
+          <p>Hakak bantu pilih add-on perlindungan tambahan yang sesuai mengikut corak bajet serta risiko keperluan harian anda.</p>
         </div>
       </div>
     </div>
   </section>
 
-<!-- ==========================================
-       4. WHY CHOOSE US (Kenapa Kena Pilih Hakak?)
-       ========================================== -->
-  <section class="why-choose section-padding">
+<section class="why-choose section-padding">
     <div class="container">
       <div class="section-header reveal">
         <h2 style="color: white;">Kenapa Kena Pilih Hakak?</h2>
@@ -1378,7 +1402,6 @@ header.scrolled .nav-links a {
       </div>
 
 <div class="why-grid">
-        <!-- Benefit 1 -->
         <div class="why-card reveal">
           <div class="why-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
@@ -1387,8 +1410,7 @@ header.scrolled .nav-links a {
           <p>Pengurusan sebut harga dan penyerahan sistem pendaftaran JPJ terus selesai dalam tempoh beberapa minit sahaja.</p>
         </div>
 
-<!-- Benefit 2 -->
-        <div class="why-card reveal">
+<div class="why-card reveal">
           <div class="why-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
           </div>
@@ -1396,8 +1418,7 @@ header.scrolled .nav-links a {
           <p>Bandingkan harga daripada pelbagai syarikat insurans untuk mendapatkan perlindungan optimum pada nilai terendah.</p>
         </div>
 
-<!-- Benefit 3 -->
-        <div class="why-card reveal">
+<div class="why-card reveal">
           <div class="why-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
           </div>
@@ -1405,8 +1426,7 @@ header.scrolled .nav-links a {
           <p>Urusan insurans dan roadtax dipakejkan sekali gus. Tiada lagi isu terlupa menghidupkan cukai jalan kenderaan anda.</p>
         </div>
 
-<!-- Benefit 4 -->
-        <div class="why-card reveal">
+<div class="why-card reveal">
           <div class="why-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
           </div>
@@ -1417,10 +1437,7 @@ header.scrolled .nav-links a {
     </div>
   </section>
 
-<!-- ==========================================
-       5. PRICING & SPECIAL OFFERS (Pakej)
-       ========================================== -->
-  <section class="pricing-section section-padding" id="pricing">
+<section class="pricing-section section-padding" id="pricing">
     <div class="container">
       <div class="section-header reveal">
         <h2>Pakej & Tawaran Insurans</h2>
@@ -1428,96 +1445,48 @@ header.scrolled .nav-links a {
       </div>
 
 <div class="pricing-grid">
-        <!-- Package 1: 1st Party -->
         <div class="price-card popular reveal">
           <div class="popular-tag">PILIHAN POPULAR</div>
           <h3 class="pc-name">1st Party</h3>
           <p class="pc-desc-short"><strong>Comprehensive Cover:</strong> Perlindungan insurans yang cover kerosakan kenderaan sendiri, kecurian serta liabiliti pihak ketiga.</p>
-
-<div class="example-box">
-            <strong>Contoh Mudah:</strong>
-            Ali ada insurans 1st party. Ali terlanggar kereta orang dan bumper kereta Ali pecah. Insurans boleh cover pembaikan kereta Ali dan tuntutan pihak yang dilanggar (tertakluk syarat polisi).
+          <div class="example-box">
+            <strong>Contoh Mudah:</strong> Ali terlanggar kereta orang dan bumper kereta Ali pecah. Insurans boleh cover pembaikan kereta Ali dan tuntutan pihak yang dilanggar.
           </div>
-
-<div class="pc-features">
-            <div class="feature-item">
-              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Cover kerosakan kereta sendiri
-            </div>
-            <div class="feature-item">
-              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Cover kecurian & kebakaran
-            </div>
-            <div class="feature-item">
-              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Cover kerosakan pihak ketiga
-            </div>
-            <div class="feature-item">
-              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Bantuan tunda kecemasan percuma
-            </div>
+          <div class="pc-features">
+            <div class="feature-item"><svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Cover kerosakan kereta sendiri</div>
+            <div class="feature-item"><svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Cover kecurian & kebakaran</div>
+            <div class="feature-item"><svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Cover kerosakan pihak ketiga</div>
+            <div class="feature-item"><svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Bantuan tunda kecemasan percuma</div>
           </div>
           <a href="https://wasap.my/60184034779/webfreesemak?text=Hi,%20saya%20berminat%20dengan%20pakej%20Insurans%201st%20Party%20(Comprehensive)." target="_blank" class="btn btn-gold" style="width: 100%;">Dapatkan Sebut Harga</a>
         </div>
 
-<!-- Package 2: 3rd Party Fire & Theft -->
-        <div class="price-card reveal">
+<div class="price-card reveal">
           <h3 class="pc-name">3rd Party Fire & Theft</h3>
           <p class="pc-desc-short"><strong>TPFT Cover:</strong> Perlindungan peringkat pertengahan yang sangat sesuai sebagai alternatif bagi kenderaan yang sudah berusia sedikit.</p>
-
-<div class="example-box">
-            <strong>Contoh Mudah:</strong>
-            Ali ambil 3rd party fire & theft. Kereta Ali terbakar atau dicuri, insurans boleh bayar tuntutan mengikut nilai perlindungan. Tapi kalau Ali accident dan bumper sendiri pecah, kos baiki ditanggung sendiri.
+          <div class="example-box">
+            <strong>Contoh Mudah:</strong> Kereta Ali terbakar/dicuri, insurans boleh bayar. Tapi kalau Ali accident biasa, kos baiki bumper kereta sendiri ditanggung Ali.
           </div>
-
-<div class="pc-features">
-            <div class="feature-item unavailable">
-              <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-              Cover kerosakan kereta sendiri
-            </div>
-            <div class="feature-item">
-              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Cover kecurian & kebakaran
-            </div>
-            <div class="feature-item">
-              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Cover kerosakan pihak ketiga
-            </div>
-            <div class="feature-item">
-              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Bantuan tunda kerosakan biasa
-            </div>
+          <div class="pc-features">
+            <div class="feature-item unavailable"><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Cover kerosakan kereta sendiri</div>
+            <div class="feature-item"><svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Cover kecurian & kebakaran</div>
+            <div class="feature-item"><svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Cover kerosakan pihak ketiga</div>
+            <div class="feature-item"><svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Bantuan tunda kerosakan biasa</div>
           </div>
           <a href="https://wasap.my/60184034779/webfreesemak?text=Hi,%20saya%20berminat%20dengan%20pakej%20Insurans%203rd%20Party%20Fire%20and%20Theft%20(TPFT)." target="_blank" class="btn btn-outline" style="width: 100%;">Dapatkan Sebut Harga</a>
         </div>
 
-<!-- Package 3: 3rd Party -->
-        <div class="price-card reveal">
+<div class="price-card reveal">
           <h3 class="pc-name">3rd Party</h3>
-          <p class="pc-desc-short"><strong>Third Party Cover:</strong> Perlindungan perlindungan asas wajib bagi mematuhi undang-undang, khas untuk menampung liabiliti pihak lain.</p>
-
-<div class="example-box">
-            <strong>Contoh Mudah:</strong>
-            Ali bawa kereta dan terlanggar kereta B. Insurans Ali akan bantu bayar kerosakan kereta B. Tetapi kereta Ali yang kemek, Ali perlu baiki sendiri menggunakan duit poket sendiri.
+          <p class="pc-desc-short"><strong>Third Party Cover:</strong> Perlindungan perlindungan asas wajib bagi mematuhi undang-undang, khas untuk menampung liabiliti pihak lain saja.</p>
+          <div class="example-box">
+            <strong>Contoh Mudah:</strong> Ali terlanggar kereta B. Insurans Ali bayar kerosakan kereta B. Tetapi untuk kereta kemek Ali, Ali keluar duit poket sendiri.
           </div>
-
-<div class="pc-features">
-            <div class="feature-item unavailable">
-              <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-              Cover kerosakan kereta sendiri
-            </div>
-            <div class="feature-item unavailable">
-              <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-              Cover kecurian & kebakaran
-            </div>
-            <div class="feature-item">
-              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Cover kerosakan pihak ketiga
-            </div>
-            <div class="feature-item unavailable">
-              <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-              Bantuan tunda kecemasan percuma
-            </div>
+          <div class="pc-features">
+            <div class="feature-item unavailable"><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Cover kerosakan kereta sendiri</div>
+            <div class="feature-item unavailable"><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Cover kecurian & kebakaran</div>
+            <div class="feature-item"><svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Cover kerosakan pihak ketiga</div>
+            <div class="feature-item unavailable"><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Bantuan tunda kecemasan percuma</div>
           </div>
           <a href="https://wasap.my/60184034779/webfreesemak?text=Hi,%20saya%20berminat%20dengan%20pakej%20Insurans%203rd%20Party." target="_blank" class="btn btn-outline" style="width: 100%;">Dapatkan Sebut Harga</a>
         </div>
@@ -1525,10 +1494,7 @@ header.scrolled .nav-links a {
     </div>
   </section>
 
-<!-- ==========================================
-       6. TESTIMONIALS SECTION
-       ========================================== -->
-  <section class="testimonials section-padding" id="testimonials">
+<section class="testimonials section-padding" id="testimonials">
     <div class="container">
       <div class="section-header reveal">
         <h2>Bukti Kepuasan Pelanggan</h2>
@@ -1536,61 +1502,43 @@ header.scrolled .nav-links a {
       </div>
 
 <div class="testimonials-grid">
-        <!-- Testimonial Image 1 -->
         <div class="testimonial-img-card reveal">
-          <img src="https://arleta.site/interactivelink/118/testimoni1.jpg" onerror="this.onerror=null; this.src='https://arleta.site/interactivelink/118/testimoni1.jpg';" alt="Testimoni Prima Insurans 1" loading="lazy">
+          <img src="https://arleta.site/interactivelink/118/testimoni1.jpg" alt="Testimoni 1" loading="lazy">
           <div class="testimonial-img-footer">Maklum Balas 1</div>
         </div>
-
-<!-- Testimonial Image 2 -->
         <div class="testimonial-img-card reveal">
-          <img src="https://arleta.site/interactivelink/118/testimoni2.jpg" onerror="this.onerror=null; this.src='https://arleta.site/interactivelink/118/testimoni2.jpg';" alt="Testimoni Prima Insurans 2" loading="lazy">
+          <img src="https://arleta.site/interactivelink/118/testimoni2.jpg" alt="Testimoni 2" loading="lazy">
           <div class="testimonial-img-footer">Maklum Balas 2</div>
         </div>
-
-<!-- Testimonial Image 3 -->
         <div class="testimonial-img-card reveal">
-          <img src="https://arleta.site/interactivelink/118/testimoni3.jpg" onerror="this.onerror=null; this.src='https://arleta.site/interactivelink/118/testimoni3.jpg';" alt="Testimoni Prima Insurans 3" loading="lazy">
+          <img src="https://arleta.site/interactivelink/118/testimoni3.jpg" alt="Testimoni 3" loading="lazy">
           <div class="testimonial-img-footer">Maklum Balas 3</div>
         </div>
-
-<!-- Testimonial Image 4 -->
         <div class="testimonial-img-card reveal">
-          <img src="https://arleta.site/interactivelink/118/testimoni4.jpg" onerror="this.onerror=null; this.src='https://arleta.site/interactivelink/118/testimoni4.jpg';" alt="Testimoni Prima Insurans 4" loading="lazy">
+          <img src="https://arleta.site/interactivelink/118/testimoni4.jpg" alt="Testimoni 4" loading="lazy">
           <div class="testimonial-img-footer">Maklum Balas 4</div>
         </div>
-
-<!-- Testimonial Image 5 -->
         <div class="testimonial-img-card reveal">
-          <img src="https://arleta.site/interactivelink/118/testimoni5.jpg" onerror="this.onerror=null; this.src='https://arleta.site/interactivelink/118/testimoni5.jpg';" alt="Testimoni Prima Insurans 5" loading="lazy">
+          <img src="https://arleta.site/interactivelink/118/testimoni5.jpg" alt="Testimoni 5" loading="lazy">
           <div class="testimonial-img-footer">Maklum Balas 5</div>
         </div>
-
-<!-- Testimonial Image 6 -->
         <div class="testimonial-img-card reveal">
-          <img src="https://arleta.site/interactivelink/118/testimoni6.jpg" onerror="this.onerror=null; this.src='https://arleta.site/interactivelink/118/testimoni6.jpg';" alt="Testimoni Prima Insurans 6" loading="lazy">
+          <img src="https://arleta.site/interactivelink/118/testimoni6.jpg" alt="Testimoni 6" loading="lazy">
           <div class="testimonial-img-footer">Maklum Balas 6</div>
         </div>
-
-<!-- Testimonial Image 7 -->
         <div class="testimonial-img-card reveal">
-          <img src="https://arleta.site/interactivelink/118/testimoni7.jpg" onerror="this.onerror=null; this.src='https://arleta.site/interactivelink/118/testimoni7.jpg';" alt="Testimoni Prima Insurans 7" loading="lazy">
+          <img src="https://arleta.site/interactivelink/118/testimoni7.jpg" alt="Testimoni 7" loading="lazy">
           <div class="testimonial-img-footer">Maklum Balas 7</div>
         </div>
-
-<!-- Testimonial Image 8 -->
         <div class="testimonial-img-card reveal">
-          <img src="https://arleta.site/interactivelink/118/testimoni8.jpg" onerror="this.onerror=null; this.src='https://arleta.site/interactivelink/118/testimoni8.jpg';" alt="Testimoni Prima Insurans 8" loading="lazy">
+          <img src="https://arleta.site/interactivelink/118/testimoni8.jpg" alt="Testimoni 8" loading="lazy">
           <div class="testimonial-img-footer">Maklum Balas 8</div>
         </div>
       </div>
     </div>
   </section>
 
-<!-- ==========================================
-       9. CONTACT SECTION & NEW DYNAMIC FORM (Polished UI)
-       ========================================== -->
-  <section class="contact-section section-padding" id="contact">
+<section class="contact-section section-padding" id="contact">
     <div class="container">
       <div class="section-header reveal">
         <h2>Mohon Sebut Harga Segera</h2>
@@ -1598,7 +1546,6 @@ header.scrolled .nav-links a {
       </div>
 
 <div class="contact-grid">
-        <!-- Form Column (Full Width & Centered with polished premium styling) -->
         <div class="contact-form-wrapper reveal">
           <form class="contact-form" id="quoteRequestForm">
             <h3>Borang Semak Harga Percuma</h3>
@@ -1609,18 +1556,16 @@ header.scrolled .nav-links a {
                 <label for="carPlate">No Plate Kenderaan <span class="required">*</span></label>
                 <div class="input-with-icon">
                   <input type="text" id="carPlate" class="form-input" placeholder="ABC 1234" required>
-                  <!-- SVG Car Icon -->
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="22" height="13" rx="2" ry="2"></rect><path d="M5 16v4"></path><path d="M19 16v4"></path><path d="M5 12h14"></path></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="22" height="13" rx="2" ry="2"></rect><path d="M5 16v4"></path><path d="M19 16v4"></path><path d="M5 12h14"></path></svg>
                 </div>
                 <small class="form-hint">Contoh: ABC1234</small>
               </div>
 
 <div class="form-group">
-                <label for="vehicleModel">Model Kereta / Motor <span class="required">*</span></label>
+                <label for="vehicleModel">Model Kenderaan <span class="required">*</span></label>
                 <div class="input-with-icon">
-                  <input type="text" id="vehicleModel" class="form-input" placeholder="Perodua Myvi 1.5" required>
-                  <!-- SVG Tag/Label Icon -->
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 12.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+                  <input type="text" id="vehicleModel" class="form-input" placeholder="Perodua Myvi" required>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 12.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
                 </div>
                 <small class="form-hint">Contoh: Proton Persona / Yamaha Y15</small>
               </div>
@@ -1628,70 +1573,73 @@ header.scrolled .nav-links a {
 
 <div class="form-row">
               <div class="form-group">
+                <label for="vehicleSpec">Spesifikasi Kenderaan <span class="required">*</span></label>
+                <div class="input-with-icon">
+                  <input type="text" id="vehicleSpec" class="form-input" placeholder="1.5 Advance VVT-i" required>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                </div>
+                <small class="form-hint">Contoh: 1.5 Premium / SE / Standard / ABS</small>
+              </div>
+
+<div class="form-group">
                 <label for="vehicleYear">Tahun Pembuatan <span class="required">*</span></label>
                 <div class="input-with-icon">
                   <select id="vehicleYear" class="form-select" required>
                     <option value="" disabled selected>Pilih Tahun</option>
                   </select>
-                  <!-- SVG Calendar Icon -->
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
                 </div>
                 <small class="form-hint">Sila pilih tahun kenderaan dibuat</small>
               </div>
+            </div>
 
-<div class="form-group">
+<div class="form-row">
+              <div class="form-group">
                 <label for="clientName">Nama Penuh Pemilik <span class="required">*</span></label>
                 <div class="input-with-icon">
                   <input type="text" id="clientName" class="form-input" placeholder="Ali bin Abu" required>
-                  <!-- SVG User Icon -->
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
                 </div>
                 <small class="form-hint">Sila isi sama seperti dalam geran / IC</small>
               </div>
-            </div>
 
-<div class="form-row">
-              <div class="form-group">
+<div class="form-group">
                 <label for="clientIc">No IC Pemilik <span class="required">*</span></label>
                 <div class="input-with-icon">
                   <input type="text" id="clientIc" class="form-input" placeholder="980102-03-4567" maxlength="14" required>
-                  <!-- SVG Shield/Lock Icon -->
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
                 </div>
                 <small class="form-hint">Format automatik: XXXXXX-XX-XXXX</small>
-              </div>
-
-<div class="form-group">
-                <label for="clientPhone">No. Telefon Bimbit <span class="required">*</span></label>
-                <div class="input-with-icon">
-                  <input type="tel" id="clientPhone" class="form-input" placeholder="0123456789" required>
-                  <!-- SVG Phone Icon -->
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                </div>
-                <small class="form-hint">Hakak akan WhatsApp sebut harga ke nombor ini</small>
               </div>
             </div>
 
 <div class="form-row">
               <div class="form-group">
-                <label for="postcode">Poskod Kawasan <span class="required">*</span></label>
+                <label for="clientPhone">No. Telefon Bimbit <span class="required">*</span></label>
                 <div class="input-with-icon">
-                  <input type="text" id="postcode" class="form-input" placeholder="43000" maxlength="5" inputmode="numeric" required>
-                  <!-- SVG Map Pin Icon -->
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                  <input type="tel" id="clientPhone" class="form-input" placeholder="0123456789" required>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
                 </div>
-                <small class="form-hint">Tepat 5 digit nombor poskod kawasan</small>
+                <small class="form-hint">Hakak akan WhatsApp sebut harga ke nombor ini</small>
               </div>
 
 <div class="form-group">
-                <label for="clientEmail">Alamat Emel <span class="required">*</span></label>
+                <label for="postcode">Poskod Kawasan <span class="required">*</span></label>
                 <div class="input-with-icon">
-                  <input type="email" id="clientEmail" class="form-input" placeholder="aliabu@gmail.com" required>
-                  <!-- SVG Mail Icon -->
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                  <input type="text" id="postcode" class="form-input" placeholder="43000" maxlength="5" inputmode="numeric" required>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
                 </div>
-                <small class="form-hint">Salinan sebut harga digital akan di-emelkan</small>
+                <small class="form-hint">Tepat 5 digit nombor poskod kawasan</small>
               </div>
+            </div>
+
+<div class="form-group">
+              <label for="clientEmail">Alamat Emel <span class="required">*</span></label>
+              <div class="input-with-icon">
+                <input type="email" id="clientEmail" class="form-input" placeholder="aliabu@gmail.com" required>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <small class="form-hint">Salinan sebut harga digital akan di-emelkan</small>
             </div>
 
 <div class="form-group">
@@ -1702,14 +1650,29 @@ header.scrolled .nav-links a {
                   <option value="3rd Party Fire & Theft (TPFT)">3rd Party Fire & Theft (TPFT)</option>
                   <option value="3rd Party (Third Party Cover)">3rd Party (Third Party Cover)</option>
                 </select>
-                <!-- SVG Award/Badge Icon -->
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
               </div>
               <small class="form-hint">Pilih jenis perlindungan utama yang anda perlukan</small>
             </div>
 
+<div class="form-group">
+              <label>Pilihan Tambahan (Add-On ✅)</label>
+              <div class="checkbox-group">
+                <label class="checkbox-label" id="lblCermin">
+                  <input type="checkbox" id="addOnCermin" value="Cermin"> Cermin
+                </label>
+                <label class="checkbox-label" id="lblBanjir">
+                  <input type="checkbox" id="addOnBanjir" value="Banjir"> Banjir
+                </label>
+                <label class="checkbox-label" id="lblTowing">
+                  <input type="checkbox" id="addOnTowing" value="Unlimited Towing"> Unlimited Towing
+                </label>
+              </div>
+              <small class="form-hint">Tanda (tick) pada perlindungan ekstra yang anda mahukan</small>
+            </div>
+
 <button type="submit" class="btn btn-gold" style="width: 100%; margin-top: 1.5rem; font-size: 1.05rem; padding: 1.1rem 2rem;">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 0.25rem;"><path d="M22 2L11 13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right: 0.25rem;"><path d="M22 2L11 13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
               Hantar Maklumat Ke WhatsApp Hakak
             </button>
           </form>
@@ -1718,10 +1681,7 @@ header.scrolled .nav-links a {
     </div>
   </section>
 
-<!-- ==========================================
-       10. FOOTER
-       ========================================== -->
-  <footer>
+<footer>
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
@@ -1729,8 +1689,7 @@ header.scrolled .nav-links a {
             <img src="https://arleta.site/interactivelink/118/logo.jpg" alt="HAKAK RENEW" style="height: 40px; width: auto; border-radius: var(--radius-sm); object-fit: contain;">
           </a>
           <p>Destinasi sehenti anda untuk pembaharuan insurans kereta dan roadtax pantas berdaftar dengan pelbagai panel utama di Malaysia.</p>
-
-</div>
+        </div>
 
 <div class="footer-col">
           <h3>Pautan Pantas</h3>
@@ -1759,14 +1718,10 @@ header.scrolled .nav-links a {
     </div>
   </footer>
 
-<!-- ==========================================
-       11. DYNAMIC FEEDBACK MODAL (GAYA KEMBALI SELESA!)
-       ========================================== -->
-  <div class="modal-overlay" id="modalOverlay">
+<div class="modal-overlay" id="modalOverlay">
     <div class="modal-card">
       <div class="modal-icon" id="modalIcon">
-        <!-- Success State SVG (Checkmark) -->
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
       </div>
       <h3 class="modal-title" id="modalTitle">Proses Berjaya!</h3>
       <p class="modal-desc" id="modalDesc">Kami sedang memproses maklumat anda.</p>
@@ -1774,23 +1729,18 @@ header.scrolled .nav-links a {
     </div>
   </div>
 
-<!-- ==========================================
-       12. JAVASCRIPT CONTROLLER
-       ========================================== -->
-  <script>
-    // Constants
-    const AGENT_WA_NUMBER = "60184034779"; // Nombor Hakak Rasmi
+<script>
+    const AGENT_WA_NUMBER = "60184034779";
 
-    // Wait until DOM is fully loaded
     document.addEventListener("DOMContentLoaded", () => {
       initHeaderScroll();
       initMobileMenu();
       initIntersectionObserverReveal();
       initContactFormSubmit();
       initNavigationHighlight();
+      initCheckboxStyling();
     });
 
-    // 1. Header background shrink on scroll
     function initHeaderScroll() {
       const header = document.getElementById("header");
       window.addEventListener("scroll", () => {
@@ -1802,7 +1752,6 @@ header.scrolled .nav-links a {
       });
     }
 
-    // 2. Mobile Nav Hamburger Animation Toggle
     function initMobileMenu() {
       const menuToggle = document.getElementById("menuToggle");
       const navLinks = document.getElementById("navLinks");
@@ -1813,7 +1762,6 @@ header.scrolled .nav-links a {
         navLinks.classList.toggle("active");
       });
 
-      // Close menu when clicking links
       links.forEach(link => {
         link.addEventListener("click", () => {
           menuToggle.classList.remove("active");
@@ -1822,15 +1770,12 @@ header.scrolled .nav-links a {
       });
     }
 
-    // 3. Scroll Reveal Animations (Intersection Observer)
     function initIntersectionObserverReveal() {
       const revealElements = document.querySelectorAll(".reveal");
-      
       const observer = new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
           if (entry.isIntersecting) {
             entry.target.classList.add("active");
-            // Unobserve element once it's revealed for better rendering performance
             observer.unobserve(entry.target);
           }
         });
@@ -1839,14 +1784,24 @@ header.scrolled .nav-links a {
         rootMargin: "0px 0px -50px 0px"
       });
 
-      revealElements.forEach(el => {
-        observer.observe(el);
+      revealElements.forEach(el => { observer.observe(el); });
+    }
+
+    // Fungsi kosmetik menukar warna latar kotak apabila ditanda (checked)
+    function initCheckboxStyling() {
+      const checkboxes = document.querySelectorAll('.checkbox-group input[type="checkbox"]');
+      checkboxes.forEach(cb => {
+        cb.addEventListener('change', (e) => {
+          if(e.target.checked) {
+            e.target.parentElement.classList.add('checked');
+          } else {
+            e.target.parentElement.classList.remove('checked');
+          }
+        });
       });
     }
 
-    // 4. Contact Form Submission Logic & Validation Rules
     function initContactFormSubmit() {
-      // 4a. Populate Year Dropdown Dinamika (1950 - 2026)
       const yearSelect = document.getElementById("vehicleYear");
       if (yearSelect) {
         const currentYear = 2026;
@@ -1858,28 +1813,20 @@ header.scrolled .nav-links a {
         }
       }
 
-      // 4b. Auto Format IC Number (Format: XXXXXX-XX-XXXX)
       const icInput = document.getElementById("clientIc");
       if (icInput) {
         icInput.addEventListener("input", (e) => {
-          let value = e.target.value.replace(/\D/g, ""); // Strip out non-digits
+          let value = e.target.value.replace(/\D/g, "");
           if (value.length > 12) value = value.slice(0, 12);
           
           let formattedValue = "";
-          if (value.length > 0) {
-            formattedValue += value.substring(0, 6);
-          }
-          if (value.length > 6) {
-            formattedValue += "-" + value.substring(6, 8);
-          }
-          if (value.length > 8) {
-            formattedValue += "-" + value.substring(8, 12);
-          }
+          if (value.length > 0) formattedValue += value.substring(0, 6);
+          if (value.length > 6) formattedValue += "-" + value.substring(6, 8);
+          if (value.length > 8) formattedValue += "-" + value.substring(8, 12);
           e.target.value = formattedValue;
         });
       }
 
-      // 4c. Limit Postcode to exactly 5 digits
       const postcodeField = document.getElementById("postcode");
       if (postcodeField) {
         postcodeField.addEventListener("input", (e) => {
@@ -1888,13 +1835,12 @@ header.scrolled .nav-links a {
       }
 
       const form = document.getElementById("quoteRequestForm");
-      
       form.addEventListener("submit", (e) => {
         e.preventDefault();
 
-        // Capture fields
         const plate = document.getElementById("carPlate").value.trim().toUpperCase();
         const model = document.getElementById("vehicleModel").value.trim();
+        const spec = document.getElementById("vehicleSpec").value.trim(); // Ambil input spesifikasi
         const year = document.getElementById("vehicleYear").value;
         const name = document.getElementById("clientName").value.trim();
         const ic = document.getElementById("clientIc").value.trim();
@@ -1903,7 +1849,14 @@ header.scrolled .nav-links a {
         const email = document.getElementById("clientEmail").value.trim();
         const type = document.getElementById("insuranceType").value;
 
-        // Validation safeguards
+        // Kumpul nilai Add-On yang ditanda oleh pelanggan
+        let selectedAddOns = [];
+        if(document.getElementById("addOnCermin").checked) selectedAddOns.push("Cermin");
+        if(document.getElementById("addOnBanjir").checked) selectedAddOns.push("Banjir");
+        if(document.getElementById("addOnTowing").checked) selectedAddOns.push("Unlimited Towing");
+        
+        const addOnsText = selectedAddOns.length > 0 ? selectedAddOns.join(", ") : "Tiada";
+
         if (postcode.length !== 5) {
           showErrorModal("Format Poskod Salah", "Sila pastikan poskod mengandungi tepat 5 digit nombor.");
           return;
@@ -1914,44 +1867,41 @@ header.scrolled .nav-links a {
           return;
         }
 
-        // Format WhatsApp dynamic message template
+        // Draf Template Mesej WhatsApp dinamik termasuk nilai Spesifikasi & Add-on
         const encodedText = encodeURIComponent(
-          `Hi Hakak Insurans!\n\n` +
+          `Hi Hakak Renew!\n\n` +
           `Saya ingin semak sebut harga insurans kenderaan saya melalui borang di website.\n\n` +
           `*Butiran Permohonan:*\n` +
           `• *No. Plate:* ${plate}\n` +
           `• *Model Kenderaan:* ${model}\n` +
+          `• *Spesifikasi:* ${spec}\n` +
           `• *Tahun Kenderaan:* ${year}\n` +
           `• *Nama Penuh:* ${name}\n` +
           `• *No. IC:* ${ic}\n` +
           `• *No. Telefon:* ${phone}\n` +
           `• *Poskod:* ${postcode}\n` +
           `• *Alamat Emel:* ${email}\n` +
-          `• *Pakej Pilihan:* ${type}\n\n` +
+          `• *Pakej Pilihan:* ${type}\n` +
+          `• *Pilihan Add-On:* ${addOnsText}\n\n` +
           `Mohon bantu dapatkan harga terbaik daripada pihak panel. Terima kasih banyak!`
         );
 
-        // construct official direct API WhatsApp URL to bypass redirection errors
         const waUrl = `https://wa.me/${AGENT_WA_NUMBER}?text=${encodedText}`;
 
-        // Launch modal status before sending
-        showSuccessModal(
-          "Proses Berjaya!", 
-          "Kami sedang memproses maklumat anda."
-        );
+        showSuccessModal("Proses Berjaya!", "Kami sedang memproses maklumat anda.");
 
-        // Dynamic change modal confirmation behavior to redirect to WhatsApp
         const modalBtn = document.querySelector("#modalOverlay button");
         modalBtn.textContent = "Buka WhatsApp Sekarang";
         modalBtn.onclick = () => {
           window.open(waUrl, "_blank");
           closeModal();
           form.reset();
+          // Reset status kelas CSS Checked pada label checkbox kotak
+          document.querySelectorAll('.checkbox-label').forEach(lbl => lbl.classList.remove('checked'));
         };
       });
     }
 
-    // 5. Active Navigation Highlight based on scrolling viewport
     function initNavigationHighlight() {
       const sections = document.querySelectorAll("section[id]");
       const navLinks = document.querySelectorAll(".nav-links a");
@@ -1960,7 +1910,6 @@ header.scrolled .nav-links a {
         let current = "";
         sections.forEach(section => {
           const sectionTop = section.offsetTop;
-          const sectionHeight = section.clientHeight;
           if (pageYOffset >= (sectionTop - 150)) {
             current = section.getAttribute("id");
           }
@@ -1975,7 +1924,6 @@ header.scrolled .nav-links a {
       });
     }
 
-    // Custom Modular Alert Modal Triggers
     function showSuccessModal(title, message) {
       const overlay = document.getElementById("modalOverlay");
       const modalIcon = document.getElementById("modalIcon");
@@ -1983,14 +1931,13 @@ header.scrolled .nav-links a {
       const modalDesc = document.getElementById("modalDesc");
 
       modalIcon.className = "modal-icon";
-      modalIcon.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>`;
+      modalIcon.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>`;
       
       modalTitle.textContent = title;
       modalDesc.textContent = message;
       overlay.classList.add("active");
     }
 
-    // Custom Modular Error Modal Triggers
     function showErrorModal(title, message) {
       const overlay = document.getElementById("modalOverlay");
       const modalIcon = document.getElementById("modalIcon");
@@ -1998,7 +1945,7 @@ header.scrolled .nav-links a {
       const modalDesc = document.getElementById("modalDesc");
 
       modalIcon.className = "modal-icon error";
-      modalIcon.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>`;
+      modalIcon.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>`;
 
       modalTitle.textContent = title;
       modalDesc.textContent = message;
@@ -2008,8 +1955,6 @@ header.scrolled .nav-links a {
     function closeModal() {
       const overlay = document.getElementById("modalOverlay");
       overlay.classList.remove("active");
-      
-      // Reset button click behaviors
       setTimeout(() => {
         const modalBtn = document.querySelector("#modalOverlay button");
         modalBtn.textContent = "Tutup";
